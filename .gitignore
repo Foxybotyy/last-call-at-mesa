@@ -1,0 +1,9 @@
+node_modules/
+dist/
+body/parts/
+film/sounds/cues.json
+__pycache__/
+*.log
+.env*
+.DS_Store
+Thumbs.db

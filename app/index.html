@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Walk around a desert filling station at dusk."><meta name="theme-color" content="#141a2c"><title>Aether Studio VERSION · Mesa Gasoline</title><style>{{CSS}}</style></head>
+<body>
+<header>
+ <b><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M1 26 15 2l14 24H1Zm7-13 7 16 7-16-7 7-7-7Z" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>AETHER</b><em>STUDIO &nbsp; VERSION</em>
+ <div id="sceneMenu"><button id="menuButton" aria-haspopup="true">Scene &nbsp;▾</button><div id="menuList" hidden><button id="saveCopy">Save on this device</button><button id="in">Open scene file…</button><button id="out">Export scene file</button><button id="exportGame">Export playable page</button><button id="resetAll">Restore original scene</button></div></div>
+ <button id="undo" title="Undo (Ctrl Z)" aria-label="Undo">↶</button><button id="redo" title="Redo (Ctrl Shift Z)" aria-label="Redo">↷</button>
+ <div class="grow"></div><button id="save" title="Save on this device (Ctrl S)">Save</button><button id="help" title="Controls" aria-label="Controls">?</button><button id="dock" title="Show or hide side panels (Tab)" aria-label="Side panels">☷</button><button id="play" class="accent">▶ &nbsp;Play</button>
+</header>
+<div id="outliner"><div class="head"><strong>Scene</strong><small id="count"></small></div><input id="search" placeholder="Find object…" aria-label="Find object"><div id="tree"></div></div>
+<main id="stage"><canvas id="view" aria-label="3D scene"></canvas>
+ <div class="tools"><button data-tool="move" class="on" title="Shift-drag to move">Move</button><button data-tool="turn" title="Shift-drag to rotate">Turn</button><button data-tool="size" title="Shift-drag to scale">Scale</button><button id="focus" title="Look at the selection (F)">Focus</button></div>
+ <div class="tools right"><select id="camera" aria-label="Camera"></select><button id="snap" title="Save a picture (K)">Photo</button></div>
+ <div id="hint" role="status"></div>
+ <div id="game"><button id="exit">← Edit</button><select id="travel" aria-label="Go to"></select><button id="hideUi">Hide</button></div>
+<div id="stick" aria-hidden="true"><i></i></div>
+ <div id="topbar"><button id="sound" aria-pressed="false">Sound off</button><button id="full">Full screen</button></div>
+ <div id="welcome"><div><h1>Mesa Gasoline</h1><p>A desert filling station at dusk. The lights are on and the door is open.</p><button id="enter">Walk in</button><p class="keys fine">W A S D to walk &nbsp; Mouse to look &nbsp; Shift to hurry &nbsp; H to see your hands &nbsp; Esc to free the mouse</p><p class="keys coarse">Left thumb to walk &nbsp; Right thumb to look</p></div></div>
+ <div id="move"><button data-key="KeyA" aria-label="Left">←</button><button data-key="KeyW" aria-label="Forward">↑</button><button data-key="KeyS" aria-label="Back">↓</button><button data-key="KeyD" aria-label="Right">→</button></div></main>
+<aside><nav><button data-tab="0" class="on">Object</button><button data-tab="1">Light</button></nav><div id="panel"></div></aside>
+<footer><span id="stats"></span><span class="grow"></span><span id="mode2">Drag to look · Right-drag to pan · Scroll to move · Shift-drag to edit</span></footer>
+<input hidden type="file" id="file" accept=".json">
+<dialog id="keys"><h2>Controls</h2><table><tr><td>Drag</td><td>Look around</td></tr><tr><td>W A S D, Q E</td><td>Move, down and up</td></tr><tr><td>Click, Shift-drag</td><td>Select, then move, turn or scale</td></tr><tr><td>Shift</td><td>Move faster</td></tr><tr><td>F, K, Tab</td><td>Focus, photo, side panels</td></tr><tr><td>H</td><td>See your hands, in Play</td></tr><tr><td>Esc</td><td>Leave Play and return to your view</td></tr></table><form method="dialog"><button class="accent">Done</button></form></dialog>
+<div id="boot" role="status"><div><b>Mesa Gasoline</b><span>Aether Studio VERSION</span><br><small id="phase">Starting</small></div></div>
+<script id="sceneData" type="application/json"></script>
+<script id="runtime" type="module">{{CODE}}</script></body></html>

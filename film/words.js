@@ -1,0 +1,20 @@
+export const WORDS = [
+  [0.9, 4.5, 'DISPATCH', "Seven, I know you're off duty. We got a 911 from Mesa Gasoline."],
+  [4.6, 7.0, 'DISPATCH', "Line's still open. Nobody's talking."],
+  [7.3, 9.3, 'DEPUTY', "I'm right here. I'll take a look."],
+  [10.2, 13.4, '', '[ bad light buzzing ]'],
+  [17.2, 20.2, '', '[ door chime ]'],
+  [20.6, 23.2, 'DEPUTY', 'Hello? ... Keys are still in it.'],
+  [25.4, 28.0, '', '[ truck engine idling ]'],
+  [28.9, 31.6, 'DEPUTY', "Hey! You're leaking fuel out here!"],
+  [40.9, 42.6, 'DEPUTY', "Sheriff's office!"],
+  [47.2, 49.2, 'DEPUTY', "Coffee's still hot."],
+  [50.6, 54.2, 'PHONE', 'Caller, are you still on the line?'],
+  [55.0, 56.6, '', '[ loud buzz outside ]'],
+  [60.6, 62.0, 'DEPUTY', 'The light ...'],
+  [64.4, 67.2, 'DEPUTY', 'Dispatch, send fire! Send everybody!'],
+  [68.5, 70.1, '', '[ silence ]'],
+  [78.6, 81.0, 'PHONE', 'Caller, are you there?'],
+  [86.2, 89.0, 'DISPATCH', 'Unit seven? ... Come in, seven.'],
+  [93.7, 95.2, '', '[ click. recording. ]']
+]

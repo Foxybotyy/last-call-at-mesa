@@ -1,0 +1,22 @@
+{
+  "name": "last-call-at-mesa",
+  "version": "1.0.0",
+  "description": "A 98-second first-person horror short made entirely in code: Three.js geometry, GLSL shaders and a frame-exact 4K recorder.",
+  "private": true,
+  "type": "module",
+  "aether": "10.1",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "still": "node tools/render.mjs 1280x720 dist/still.png",
+    "film": "node tools/film.mjs",
+    "test": "node tools/test.mjs",
+    "light": "node tools/trace.mjs",
+    "body": "node body/drape.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
