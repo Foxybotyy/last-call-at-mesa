@@ -28,7 +28,7 @@ const [station, film] = await Promise.all([
   bundle('film/main.js', 'film', false)
 ])
 
-const notice = '<!--\n' + fs.readFileSync('THREE-LICENSE.txt', 'utf8').replaceAll('--', '—') + '\n--></head>'
+const notice = '<!--\n' + fs.readFileSync('licenses/three.js.txt', 'utf8').replaceAll('--', '—') + '\n--></head>'
 const studio = fs
   .readFileSync('app/index.html', 'utf8')
   .replaceAll('VERSION', engine)

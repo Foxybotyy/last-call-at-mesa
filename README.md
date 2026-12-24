@@ -129,6 +129,7 @@ The project was directed by Foxybotyy and coded with Claude Code, one part at a 
 | `film/` | The story: camera path, shots, fuel, blast, lens effects and captions |
 | `film/effects/` | The volumetric fire, smoke and explosions |
 | `film/sounds/` | Sound effects and voices |
+| `licenses/` | The license for Three.js |
 | `station/` | Everything standing at the gas station |
 | `tools/` | Build, render, sound mix, light tracing and tests |
 
@@ -201,6 +202,6 @@ The tests open the real pages in Chrome and use real mouse, keyboard and touch i
 
 ## Credits
 
-- Built with [Three.js](https://threejs.org/), MIT licensed. See `THREE-LICENSE.txt`.
+- Built with [Three.js](https://threejs.org/). Its MIT license is in `licenses/three.js.txt` and covers Three.js only.
 - Voices and sound effects were generated with ElevenLabs through [fal](https://fal.ai/). They are AI voices, not recordings of real people.
 - Mesa Gasoline, Mesa County and everyone in the story are fictional.
