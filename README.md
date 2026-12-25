@@ -23,6 +23,7 @@ An off-duty deputy answers a silent 911 call from a desert gas station. The ligh
 - [Tests](#tests)
 - [Known limits](#known-limits)
 - [Credits](#credits)
+- [Rights](#rights)
 
 ## What is in here
 
@@ -205,3 +206,7 @@ The tests open the real pages in Chrome and use real mouse, keyboard and touch i
 - Built with [Three.js](https://threejs.org/). Its MIT license is in `licenses/three.js.txt` and covers Three.js only.
 - Voices and sound effects were generated with ElevenLabs through [fal](https://fal.ai/). They are AI voices, not recordings of real people.
 - Mesa Gasoline, Mesa County and everyone in the story are fictional.
+
+## Rights
+
+© 2026 Foxybotyy. All rights reserved. You are welcome to read the code and run it on your own computer. Please ask before reusing any of it. See `LICENSE`.

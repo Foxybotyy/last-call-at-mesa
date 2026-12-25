@@ -2,6 +2,7 @@
   "name": "last-call-at-mesa",
   "version": "1.0.0",
   "description": "A 98-second first-person horror short made entirely in code: Three.js geometry, GLSL shaders and a frame-exact 4K recorder.",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "type": "module",
   "aether": "10.1",
