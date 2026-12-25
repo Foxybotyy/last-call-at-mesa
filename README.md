@@ -23,7 +23,7 @@ An off-duty deputy answers a silent 911 call from a desert gas station. The ligh
 - [Tests](#tests)
 - [Known limits](#known-limits)
 - [Credits](#credits)
-- [Rights](#rights)
+- [License](#license)
 
 ## What is in here
 
@@ -207,6 +207,17 @@ The tests open the real pages in Chrome and use real mouse, keyboard and touch i
 - Voices and sound effects were generated with ElevenLabs through [fal](https://fal.ai/). They are AI voices, not recordings of real people.
 - Mesa Gasoline, Mesa County and everyone in the story are fictional.
 
-## Rights
+## License
 
-© 2026 Foxybotyy. All rights reserved. You are welcome to read the code and run it on your own computer. Please ask before reusing any of it. See `LICENSE`.
+Last Call at Mesa is open source under the MIT License, except for the engine and the sound files.
+
+| Part | You can |
+| --- | --- |
+| The station, props, deputy, story, explosions, tools and docs | Use, change and share them, also in paid work. Keep the copyright notice |
+| The pictures and video of the film | The same |
+| `engine/`, the Aether engine | Read it and run it with this project. All other rights are reserved |
+| `film/sounds/` | Use it to build this film's soundtrack. ElevenLabs does not allow its sound effects to be shared as separate files |
+
+Most scene files call the engine, so to use them in your own project you will need to swap in your own versions of those functions.
+
+Details are in `LICENSE`, `engine/LICENSE` and `film/sounds/LICENSE`.
